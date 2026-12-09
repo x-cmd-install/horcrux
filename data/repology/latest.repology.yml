@@ -1,14 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: horcrux
-  visiblename: horcrux
-  version: 0.3-unstable-2023-09-19
-  origversion: null
-  status: ignored
-  summary: Split your file into encrypted fragments so that you don't need to remember a passcode
-  maintainers:
-    - markus-heinrich@github
-  licenses:
-    - MIT
 - repo: aur
   srcname: horcrux
   binname: horcrux
@@ -50,11 +39,11 @@
   binname: horcrux
   visiblename: security/horcrux
   version: "0.3"
-  origversion: "0.3_47"
+  origversion: "0.3_48"
   status: newest
   summary: Split files into encrypted fragments
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - security
 - repo: macports
@@ -72,6 +61,17 @@
   categories:
     - sysutils
 - repo: nix_stable_24_11
+  srcname: horcrux
+  visiblename: horcrux
+  version: 0.3-unstable-2023-09-19
+  origversion: null
+  status: ignored
+  summary: Split your file into encrypted fragments so that you don't need to remember a passcode
+  maintainers:
+    - markus-heinrich@github
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
   srcname: horcrux
   visiblename: horcrux
   version: 0.3-unstable-2023-09-19
@@ -102,6 +102,18 @@
   summary: Split your file into encrypted fragments so that you don't need to remember a passcode
   maintainers:
     - markus-heinrich@github
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: horcrux
+  visiblename: horcrux
+  version: 0.3-unstable-2023-09-19
+  origversion: null
+  status: ignored
+  summary: Split your file into encrypted fragments so that you don't need to remember a passcode
+  maintainers:
+    - markus-heinrich@github
+    - rpgeorg@clemson.edu
   licenses:
     - MIT
 - repo: nix_unstable
