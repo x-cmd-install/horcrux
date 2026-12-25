@@ -137,3 +137,39 @@
   status: outdated
   licenses:
     - MIT
+- repo: vaur
+  srcname: horcrux
+  binname: horcrux
+  visiblename: horcrux
+  version: "0.3"
+  origversion: 0.3-2
+  status: newest
+  summary: Split your file into encrypted fragments so that you don't need to remember a passcode
+  maintainers:
+    - tippfehlr@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: horcrux-bin
+  binname: horcrux-bin
+  visiblename: horcrux-bin
+  version: "0.2"
+  origversion: 0.2-1
+  status: outdated
+  summary: Split your file into encrypted horcruxes so that you don't need to remember a passcode
+  maintainers:
+    - alphajack@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: horcrux-git
+  binname: horcrux-git
+  visiblename: horcrux-git
+  version: 0.3.r16.g6575949
+  origversion: 0.3.r16.g6575949-2
+  status: rolling
+  summary: Split your file into encrypted fragments so that you don't need to remember a passcode
+  maintainers:
+    - alphajack@aur
+  licenses:
+    - MIT
